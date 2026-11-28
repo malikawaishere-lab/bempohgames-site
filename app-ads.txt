@@ -1,0 +1,2 @@
+# app-ads.txt for bempohgames.com
+# Paste the lines from LevelPlay (platform.ironsrc.com > Setup > app-ads.txt) below this line.
